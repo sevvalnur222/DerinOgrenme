@@ -1,0 +1,16 @@
+model,olcut,ort_fark_yp,std,min,maks,pozitif_tohum,tohum_sayisi
+OzgunCNN,temiz,1.99,3.81,-1.48,8.19,3,5
+OzgunCNN,gorulen_bozulma_ort,20.14,8.11,9.23,29.64,5,5
+OzgunCNN,gorulmeyen_bozulma_ort,12.61,1.94,9.94,14.32,5,5
+ResNet50,temiz,-0.21,1.87,-2.08,2.53,2,5
+ResNet50,gorulen_bozulma_ort,5.1,1.52,3.2,6.76,5,5
+ResNet50,gorulmeyen_bozulma_ort,1.31,1.5,-1.16,2.48,4,5
+DenseNet121,temiz,0.23,1.21,-1.28,1.91,3,5
+DenseNet121,gorulen_bozulma_ort,6.61,1.53,5.2,8.96,5,5
+DenseNet121,gorulmeyen_bozulma_ort,3.3,1.46,1.49,5.47,5,5
+MobileNetV2,temiz,-0.17,0.89,-1.28,0.62,3,5
+MobileNetV2,gorulen_bozulma_ort,16.71,2.89,13.4,20.85,5,5
+MobileNetV2,gorulmeyen_bozulma_ort,4.79,1.02,3.5,6.04,5,5
+EfficientNetB0,temiz,-0.57,0.48,-1.31,-0.02,0,5
+EfficientNetB0,gorulen_bozulma_ort,7.35,0.72,6.7,8.45,5,5
+EfficientNetB0,gorulmeyen_bozulma_ort,1.78,0.91,0.88,3.13,5,5
