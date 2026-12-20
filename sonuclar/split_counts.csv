@@ -1,0 +1,10 @@
+class,test,train,validation
+Cardboard,69,323,69
+Food Organics,62,288,61
+Glass,63,294,63
+Metal,118,553,119
+Miscellaneous Trash,75,346,74
+Paper,75,350,75
+Plastic,138,645,138
+Textile Trash,48,222,48
+Vegetation,65,305,66

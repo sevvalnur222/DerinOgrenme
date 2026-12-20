@@ -1,0 +1,19 @@
+# Python çalışma ortamı
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+
+# İndirilen ham veri ve yeni deney çıktıları
+data/
+yeni_sonuclar/
+latency_yeni.csv
+
+# Yerel makine ve editör dosyaları
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

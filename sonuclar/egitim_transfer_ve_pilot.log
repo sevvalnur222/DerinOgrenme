@@ -1,0 +1,237 @@
+AUDIT {"num_raw": 4752, "num_kept": 4752, "removed": 0, "conflicting_hash_groups": 0, "unreadable": [], "raw_class_counts": {"Cardboard": 461, "Food Organics": 411, "Glass": 420, "Metal": 790, "Miscellaneous Trash": 495, "Paper": 500, "Plastic": 921, "Textile Trash": 318, "Vegetation": 436}, "kept_class_counts": {"Cardboard": 461, "Food Organics": 411, "Glass": 420, "Metal": 790, "Miscellaneous Trash": 495, "Paper": 500, "Plastic": 921, "Textile Trash": 318, "Vegetation": 436}, "size_counts": {"524x524": 4752}}
+SPLIT 3326 713 713
+MODEL: OzgunCNN
+/home/agent/.local/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/12
+70/70 - 7s - 100ms/step - accuracy: 0.3972 - loss: 1.6264 - val_accuracy: 0.0884 - val_loss: 3.3693
+Epoch 2/12
+70/70 - 5s - 66ms/step - accuracy: 0.5277 - loss: 1.2705 - val_accuracy: 0.0884 - val_loss: 5.3334
+Epoch 3/12
+70/70 - 4s - 57ms/step - accuracy: 0.5740 - loss: 1.1067 - val_accuracy: 0.0898 - val_loss: 5.0815
+Epoch 4/12
+70/70 - 3s - 48ms/step - accuracy: 0.6197 - loss: 0.9859 - val_accuracy: 0.0884 - val_loss: 7.4210
+Epoch 5/12
+70/70 - 3s - 48ms/step - accuracy: 0.6332 - loss: 0.9695 - val_accuracy: 0.1038 - val_loss: 4.7495
+OzgunCNN temiz {'accuracy': 0.08835904628330996, 'macro_precision': 0.009817671809256662, 'macro_recall': 0.1111111111111111, 'macro_f1': 0.018041237113402064}
+OzgunCNN coz64 {'accuracy': 0.08835904628330996, 'macro_precision': 0.009817671809256662, 'macro_recall': 0.1111111111111111, 'macro_f1': 0.018041237113402064}
+OzgunCNN coz32 {'accuracy': 0.08835904628330996, 'macro_precision': 0.009817671809256662, 'macro_recall': 0.1111111111111111, 'macro_f1': 0.018041237113402064}
+OzgunCNN jpeg50 {'accuracy': 0.08835904628330996, 'macro_precision': 0.009817671809256662, 'macro_recall': 0.1111111111111111, 'macro_f1': 0.018041237113402064}
+OzgunCNN jpeg20 {'accuracy': 0.08835904628330996, 'macro_precision': 0.009817671809256662, 'macro_recall': 0.1111111111111111, 'macro_f1': 0.018041237113402064}
+OzgunCNN blur1 {'accuracy': 0.08835904628330996, 'macro_precision': 0.009817671809256662, 'macro_recall': 0.1111111111111111, 'macro_f1': 0.018041237113402064}
+OzgunCNN blur2_5 {'accuracy': 0.08835904628330996, 'macro_precision': 0.009817671809256662, 'macro_recall': 0.1111111111111111, 'macro_f1': 0.018041237113402064}
+COMPLETED: OzgunCNN
+MODEL: OzgunCNN-KA
+/home/agent/.local/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/12
+70/70 - 7s - 101ms/step - accuracy: 0.3569 - loss: 1.7505 - val_accuracy: 0.0884 - val_loss: 2.4686
+Epoch 2/12
+70/70 - 5s - 72ms/step - accuracy: 0.4946 - loss: 1.3840 - val_accuracy: 0.0898 - val_loss: 2.5415
+Epoch 3/12
+70/70 - 3s - 47ms/step - accuracy: 0.5562 - loss: 1.2177 - val_accuracy: 0.0898 - val_loss: 4.7096
+Epoch 4/12
+70/70 - 3s - 47ms/step - accuracy: 0.5851 - loss: 1.1094 - val_accuracy: 0.2230 - val_loss: 1.9339
+Epoch 5/12
+70/70 - 3s - 45ms/step - accuracy: 0.5953 - loss: 1.0671 - val_accuracy: 0.3773 - val_loss: 1.7876
+Epoch 6/12
+70/70 - 4s - 50ms/step - accuracy: 0.6320 - loss: 0.9631 - val_accuracy: 0.3380 - val_loss: 2.4361
+Epoch 7/12
+70/70 - 4s - 51ms/step - accuracy: 0.6488 - loss: 0.9144 - val_accuracy: 0.3072 - val_loss: 2.0835
+Epoch 8/12
+70/70 - 3s - 46ms/step - accuracy: 0.6813 - loss: 0.8493 - val_accuracy: 0.5624 - val_loss: 1.2945
+Epoch 9/12
+70/70 - 3s - 50ms/step - accuracy: 0.6981 - loss: 0.7713 - val_accuracy: 0.5806 - val_loss: 1.1789
+Epoch 10/12
+70/70 - 4s - 61ms/step - accuracy: 0.7222 - loss: 0.7296 - val_accuracy: 0.3604 - val_loss: 2.2873
+Epoch 11/12
+70/70 - 5s - 64ms/step - accuracy: 0.7345 - loss: 0.6973 - val_accuracy: 0.3086 - val_loss: 2.1099
+Epoch 12/12
+70/70 - 6s - 86ms/step - accuracy: 0.7453 - loss: 0.6544 - val_accuracy: 0.3829 - val_loss: 2.3745
+OzgunCNN-KA temiz {'accuracy': 0.5666199158485273, 'macro_precision': 0.6631106721866883, 'macro_recall': 0.5998851725982652, 'macro_f1': 0.5921092700963162}
+OzgunCNN-KA coz64 {'accuracy': 0.541374474053296, 'macro_precision': 0.6490048617963278, 'macro_recall': 0.5746198404685857, 'macro_f1': 0.5633905233028286}
+OzgunCNN-KA coz32 {'accuracy': 0.4670406732117812, 'macro_precision': 0.6177345915607975, 'macro_recall': 0.4937904756802784, 'macro_f1': 0.4796849484738095}
+OzgunCNN-KA jpeg50 {'accuracy': 0.5582047685834503, 'macro_precision': 0.6541964664692592, 'macro_recall': 0.589954978411944, 'macro_f1': 0.578525925006024}
+OzgunCNN-KA jpeg20 {'accuracy': 0.5329593267882188, 'macro_precision': 0.6374835016308954, 'macro_recall': 0.570987648064454, 'macro_f1': 0.5491062878384154}
+OzgunCNN-KA blur1 {'accuracy': 0.5077138849929874, 'macro_precision': 0.636733236976419, 'macro_recall': 0.5401320879442091, 'macro_f1': 0.5304113552442021}
+OzgunCNN-KA blur2_5 {'accuracy': 0.4109396914446003, 'macro_precision': 0.5774668595747027, 'macro_recall': 0.4249219029651832, 'macro_f1': 0.40065430080329134}
+COMPLETED: OzgunCNN-KA
+MODEL: ResNet50
+Downloading data from https://storage.googleapis.com/tensorflow/keras-applications/resnet/resnet50_weights_tf_dim_ordering_tf_kernels_notop.h5
+
+/home/agent/.local/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/20
+70/70 - 1s - 10ms/step - accuracy: 0.5072 - loss: 1.5068 - val_accuracy: 0.6830 - val_loss: 0.9631
+Epoch 2/20
+70/70 - 0s - 3ms/step - accuracy: 0.6981 - loss: 0.8052 - val_accuracy: 0.7391 - val_loss: 0.8042
+Epoch 3/20
+70/70 - 0s - 3ms/step - accuracy: 0.7640 - loss: 0.6015 - val_accuracy: 0.7644 - val_loss: 0.7137
+Epoch 4/20
+70/70 - 0s - 3ms/step - accuracy: 0.8247 - loss: 0.4586 - val_accuracy: 0.7532 - val_loss: 0.7618
+Epoch 5/20
+70/70 - 0s - 3ms/step - accuracy: 0.8385 - loss: 0.3955 - val_accuracy: 0.7574 - val_loss: 0.7178
+Epoch 6/20
+70/70 - 0s - 2ms/step - accuracy: 0.8809 - loss: 0.3060 - val_accuracy: 0.7742 - val_loss: 0.7335
+Epoch 7/20
+70/70 - 0s - 3ms/step - accuracy: 0.9020 - loss: 0.2479 - val_accuracy: 0.7756 - val_loss: 0.7099
+Epoch 8/20
+70/70 - 0s - 2ms/step - accuracy: 0.9110 - loss: 0.2159 - val_accuracy: 0.7770 - val_loss: 0.7185
+Epoch 9/20
+70/70 - 0s - 3ms/step - accuracy: 0.9272 - loss: 0.1811 - val_accuracy: 0.7896 - val_loss: 0.7467
+Epoch 10/20
+70/70 - 0s - 3ms/step - accuracy: 0.9426 - loss: 0.1453 - val_accuracy: 0.7770 - val_loss: 0.7652
+Epoch 11/20
+70/70 - 0s - 5ms/step - accuracy: 0.9519 - loss: 0.1277 - val_accuracy: 0.7812 - val_loss: 0.7571
+Epoch 12/20
+70/70 - 0s - 6ms/step - accuracy: 0.9495 - loss: 0.1259 - val_accuracy: 0.7826 - val_loss: 0.7431
+ResNet50 temiz {'accuracy': 0.7699859747545582, 'macro_precision': 0.7904912432630583, 'macro_recall': 0.7775634723876615, 'macro_f1': 0.7798727549466702}
+ResNet50 coz64 {'accuracy': 0.7349228611500701, 'macro_precision': 0.7593851685510734, 'macro_recall': 0.7407352984918139, 'macro_f1': 0.7472219106125719}
+ResNet50 coz32 {'accuracy': 0.6143057503506312, 'macro_precision': 0.678345975944951, 'macro_recall': 0.6281009160687412, 'macro_f1': 0.6325182645124273}
+ResNet50 jpeg50 {'accuracy': 0.729312762973352, 'macro_precision': 0.761631465201228, 'macro_recall': 0.7372706785020673, 'macro_f1': 0.740849006159828}
+ResNet50 jpeg20 {'accuracy': 0.6493688639551192, 'macro_precision': 0.6823604182245553, 'macro_recall': 0.658406119804742, 'macro_f1': 0.6566386307304133}
+ResNet50 blur1 {'accuracy': 0.7152875175315568, 'macro_precision': 0.7468949806384635, 'macro_recall': 0.7239541175725913, 'macro_f1': 0.7302645135455077}
+ResNet50 blur2_5 {'accuracy': 0.48667601683029454, 'macro_precision': 0.5492659266989782, 'macro_recall': 0.4904375316698714, 'macro_f1': 0.48544596729292355}
+COMPLETED: ResNet50
+MODEL: DenseNet121
+Downloading data from https://storage.googleapis.com/tensorflow/keras-applications/densenet/densenet121_weights_tf_dim_ordering_tf_kernels_notop.h5
+
+       0/29084464 ━━━━━━━━━━━━━━━━━━━━ 0s 0s/step
+/home/agent/.local/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/20
+70/70 - 1s - 18ms/step - accuracy: 0.4257 - loss: 1.7889 - val_accuracy: 0.6311 - val_loss: 1.1166
+Epoch 2/20
+70/70 - 2s - 22ms/step - accuracy: 0.6212 - loss: 1.0131 - val_accuracy: 0.6999 - val_loss: 0.9172
+Epoch 3/20
+70/70 - 0s - 4ms/step - accuracy: 0.6927 - loss: 0.8138 - val_accuracy: 0.7293 - val_loss: 0.8066
+Epoch 4/20
+70/70 - 0s - 4ms/step - accuracy: 0.7486 - loss: 0.6477 - val_accuracy: 0.7447 - val_loss: 0.7630
+Epoch 5/20
+70/70 - 0s - 3ms/step - accuracy: 0.7922 - loss: 0.5564 - val_accuracy: 0.7125 - val_loss: 0.7896
+Epoch 6/20
+70/70 - 0s - 4ms/step - accuracy: 0.8169 - loss: 0.4953 - val_accuracy: 0.7756 - val_loss: 0.7025
+Epoch 7/20
+70/70 - 0s - 4ms/step - accuracy: 0.8440 - loss: 0.4039 - val_accuracy: 0.7644 - val_loss: 0.6831
+Epoch 8/20
+70/70 - 0s - 3ms/step - accuracy: 0.8509 - loss: 0.3822 - val_accuracy: 0.7812 - val_loss: 0.6923
+Epoch 9/20
+70/70 - 0s - 4ms/step - accuracy: 0.8806 - loss: 0.3174 - val_accuracy: 0.7910 - val_loss: 0.6900
+Epoch 10/20
+70/70 - 0s - 4ms/step - accuracy: 0.8833 - loss: 0.2855 - val_accuracy: 0.8008 - val_loss: 0.6723
+Epoch 11/20
+70/70 - 0s - 4ms/step - accuracy: 0.9053 - loss: 0.2382 - val_accuracy: 0.7812 - val_loss: 0.7042
+Epoch 12/20
+70/70 - 0s - 3ms/step - accuracy: 0.9104 - loss: 0.2236 - val_accuracy: 0.8050 - val_loss: 0.6980
+Epoch 13/20
+70/70 - 0s - 3ms/step - accuracy: 0.9134 - loss: 0.2189 - val_accuracy: 0.8149 - val_loss: 0.6691
+Epoch 14/20
+70/70 - 0s - 3ms/step - accuracy: 0.9221 - loss: 0.1921 - val_accuracy: 0.7966 - val_loss: 0.6946
+Epoch 15/20
+70/70 - 0s - 3ms/step - accuracy: 0.9396 - loss: 0.1670 - val_accuracy: 0.7994 - val_loss: 0.6903
+Epoch 16/20
+70/70 - 0s - 4ms/step - accuracy: 0.9354 - loss: 0.1622 - val_accuracy: 0.8121 - val_loss: 0.7232
+Epoch 17/20
+70/70 - 0s - 4ms/step - accuracy: 0.9513 - loss: 0.1402 - val_accuracy: 0.8093 - val_loss: 0.7316
+Epoch 18/20
+70/70 - 0s - 4ms/step - accuracy: 0.9507 - loss: 0.1344 - val_accuracy: 0.7994 - val_loss: 0.7629
+DenseNet121 temiz {'accuracy': 0.788218793828892, 'macro_precision': 0.8044254168060477, 'macro_recall': 0.8024347765569506, 'macro_f1': 0.802077374135869}
+DenseNet121 coz64 {'accuracy': 0.7545582047685835, 'macro_precision': 0.7691812773160992, 'macro_recall': 0.7673729246921019, 'macro_f1': 0.7651845348986999}
+DenseNet121 coz32 {'accuracy': 0.6325385694249649, 'macro_precision': 0.6546953607229054, 'macro_recall': 0.6478821853179624, 'macro_f1': 0.6425543775053487}
+DenseNet121 jpeg50 {'accuracy': 0.7054698457223001, 'macro_precision': 0.7016402539155671, 'macro_recall': 0.737526633426349, 'macro_f1': 0.7116489435272424}
+DenseNet121 jpeg20 {'accuracy': 0.6143057503506312, 'macro_precision': 0.621806717209208, 'macro_recall': 0.6429131237473287, 'macro_f1': 0.6152079341783024}
+DenseNet121 blur1 {'accuracy': 0.6928471248246845, 'macro_precision': 0.7109116024656364, 'macro_recall': 0.704350459361949, 'macro_f1': 0.7005094732546898}
+DenseNet121 blur2_5 {'accuracy': 0.4782608695652174, 'macro_precision': 0.5253906299501309, 'macro_recall': 0.4792330657736439, 'macro_f1': 0.46368359288455313}
+COMPLETED: DenseNet121
+MODEL: MobileNetV2
+Downloading data from https://storage.googleapis.com/tensorflow/keras-applications/mobilenet_v2/mobilenet_v2_weights_tf_dim_ordering_tf_kernels_1.0_96_no_top.h5
+
+      0/9406464 ━━━━━━━━━━━━━━━━━━━━ 0s 0s/step
+/home/agent/.local/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/20
+70/70 - 1s - 11ms/step - accuracy: 0.4907 - loss: 1.4078 - val_accuracy: 0.6732 - val_loss: 0.9118
+Epoch 2/20
+70/70 - 0s - 3ms/step - accuracy: 0.7234 - loss: 0.7164 - val_accuracy: 0.7349 - val_loss: 0.7593
+Epoch 3/20
+70/70 - 0s - 3ms/step - accuracy: 0.8052 - loss: 0.5197 - val_accuracy: 0.7504 - val_loss: 0.7118
+Epoch 4/20
+70/70 - 0s - 3ms/step - accuracy: 0.8518 - loss: 0.3742 - val_accuracy: 0.7672 - val_loss: 0.6696
+Epoch 5/20
+70/70 - 0s - 3ms/step - accuracy: 0.8882 - loss: 0.2881 - val_accuracy: 0.7714 - val_loss: 0.6635
+Epoch 6/20
+70/70 - 0s - 3ms/step - accuracy: 0.9194 - loss: 0.2188 - val_accuracy: 0.7686 - val_loss: 0.7007
+Epoch 7/20
+70/70 - 0s - 4ms/step - accuracy: 0.9336 - loss: 0.1770 - val_accuracy: 0.7826 - val_loss: 0.6871
+Epoch 8/20
+70/70 - 0s - 3ms/step - accuracy: 0.9549 - loss: 0.1388 - val_accuracy: 0.7714 - val_loss: 0.6664
+Epoch 9/20
+70/70 - 0s - 6ms/step - accuracy: 0.9699 - loss: 0.1079 - val_accuracy: 0.7798 - val_loss: 0.6674
+Epoch 10/20
+70/70 - 0s - 4ms/step - accuracy: 0.9756 - loss: 0.0881 - val_accuracy: 0.7826 - val_loss: 0.6607
+Epoch 11/20
+70/70 - 0s - 4ms/step - accuracy: 0.9799 - loss: 0.0762 - val_accuracy: 0.7868 - val_loss: 0.6946
+Epoch 12/20
+70/70 - 0s - 2ms/step - accuracy: 0.9826 - loss: 0.0676 - val_accuracy: 0.7868 - val_loss: 0.6970
+Epoch 13/20
+70/70 - 0s - 3ms/step - accuracy: 0.9856 - loss: 0.0533 - val_accuracy: 0.7882 - val_loss: 0.7207
+Epoch 14/20
+70/70 - 0s - 2ms/step - accuracy: 0.9892 - loss: 0.0475 - val_accuracy: 0.7784 - val_loss: 0.7346
+Epoch 15/20
+70/70 - 0s - 2ms/step - accuracy: 0.9916 - loss: 0.0412 - val_accuracy: 0.7938 - val_loss: 0.7512
+MobileNetV2 temiz {'accuracy': 0.7812061711079944, 'macro_precision': 0.782561207277969, 'macro_recall': 0.7985024319226505, 'macro_f1': 0.7887422869468068}
+MobileNetV2 coz64 {'accuracy': 0.6732117812061711, 'macro_precision': 0.7005176953038015, 'macro_recall': 0.6973343549123852, 'macro_f1': 0.6752748230425945}
+MobileNetV2 coz32 {'accuracy': 0.3814866760168303, 'macro_precision': 0.5550329507870111, 'macro_recall': 0.4147394547634839, 'macro_f1': 0.37649098761938343}
+MobileNetV2 jpeg50 {'accuracy': 0.5680224403927069, 'macro_precision': 0.6224028950215232, 'macro_recall': 0.5966820171200882, 'macro_f1': 0.5565373072445666}
+MobileNetV2 jpeg20 {'accuracy': 0.36746143057503505, 'macro_precision': 0.4280696952122522, 'macro_recall': 0.4020828275820907, 'macro_f1': 0.35362958647716314}
+MobileNetV2 blur1 {'accuracy': 0.5778401122019635, 'macro_precision': 0.6472498274309969, 'macro_recall': 0.6082069349565644, 'macro_f1': 0.580148183936088}
+MobileNetV2 blur2_5 {'accuracy': 0.2244039270687237, 'macro_precision': 0.3453294025566049, 'macro_recall': 0.262391312998935, 'macro_f1': 0.20105931400247898}
+COMPLETED: MobileNetV2
+MODEL: EfficientNetB0
+Downloading data from https://storage.googleapis.com/keras-applications/efficientnetb0_notop.h5
+
+       0/16705208 ━━━━━━━━━━━━━━━━━━━━ 0s 0s/step
+/home/agent/.local/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/20
+70/70 - 1s - 10ms/step - accuracy: 0.5508 - loss: 1.2568 - val_accuracy: 0.7195 - val_loss: 0.8531
+Epoch 2/20
+70/70 - 0s - 2ms/step - accuracy: 0.7495 - loss: 0.6913 - val_accuracy: 0.7489 - val_loss: 0.7332
+Epoch 3/20
+70/70 - 0s - 2ms/step - accuracy: 0.8193 - loss: 0.5052 - val_accuracy: 0.7560 - val_loss: 0.6925
+Epoch 4/20
+70/70 - 0s - 2ms/step - accuracy: 0.8659 - loss: 0.3892 - val_accuracy: 0.7798 - val_loss: 0.6548
+Epoch 5/20
+70/70 - 0s - 2ms/step - accuracy: 0.8993 - loss: 0.2994 - val_accuracy: 0.7686 - val_loss: 0.6485
+Epoch 6/20
+70/70 - 0s - 2ms/step - accuracy: 0.9212 - loss: 0.2414 - val_accuracy: 0.7784 - val_loss: 0.6359
+Epoch 7/20
+70/70 - 0s - 2ms/step - accuracy: 0.9444 - loss: 0.1826 - val_accuracy: 0.7798 - val_loss: 0.6407
+Epoch 8/20
+70/70 - 0s - 2ms/step - accuracy: 0.9531 - loss: 0.1514 - val_accuracy: 0.7868 - val_loss: 0.6320
+Epoch 9/20
+70/70 - 0s - 2ms/step - accuracy: 0.9672 - loss: 0.1211 - val_accuracy: 0.7840 - val_loss: 0.6477
+Epoch 10/20
+70/70 - 0s - 2ms/step - accuracy: 0.9747 - loss: 0.1006 - val_accuracy: 0.7854 - val_loss: 0.6452
+Epoch 11/20
+70/70 - 0s - 2ms/step - accuracy: 0.9802 - loss: 0.0851 - val_accuracy: 0.7770 - val_loss: 0.6497
+Epoch 12/20
+70/70 - 0s - 2ms/step - accuracy: 0.9862 - loss: 0.0683 - val_accuracy: 0.7784 - val_loss: 0.6758
+Epoch 13/20
+70/70 - 0s - 2ms/step - accuracy: 0.9880 - loss: 0.0597 - val_accuracy: 0.7896 - val_loss: 0.6627
+EfficientNetB0 temiz {'accuracy': 0.7854137447405329, 'macro_precision': 0.7881676410779994, 'macro_recall': 0.7962160941153184, 'macro_f1': 0.790077681866757}
+EfficientNetB0 coz64 {'accuracy': 0.7223001402524544, 'macro_precision': 0.732006035681911, 'macro_recall': 0.7313130574609684, 'macro_f1': 0.7287195949099217}
+EfficientNetB0 coz32 {'accuracy': 0.5652173913043478, 'macro_precision': 0.644073890507999, 'macro_recall': 0.562882399588111, 'macro_f1': 0.5588371689766594}
+EfficientNetB0 jpeg50 {'accuracy': 0.6928471248246845, 'macro_precision': 0.7028657034296955, 'macro_recall': 0.6979754349997652, 'macro_f1': 0.6949252646105937}
+EfficientNetB0 jpeg20 {'accuracy': 0.6409537166900421, 'macro_precision': 0.6462834252065974, 'macro_recall': 0.6368701883971573, 'macro_f1': 0.6363377353670125}
+EfficientNetB0 blur1 {'accuracy': 0.6858345021037868, 'macro_precision': 0.7243023350380848, 'macro_recall': 0.6865319869131249, 'macro_f1': 0.6949235477983786}
+EfficientNetB0 blur2_5 {'accuracy': 0.38429172510518933, 'macro_precision': 0.5710725585211246, 'macro_recall': 0.3736018452897479, 'macro_f1': 0.35601183767017436}
+COMPLETED: EfficientNetB0
+                clean_macro_f1  corrupted_macro_f1  delta_f1_pp  worst_macro_f1
+model                                                                          
+ResNet50              0.779873            0.665490    11.438304        0.485446
+DenseNet121           0.802077            0.649798    15.227923        0.463684
+MobileNetV2           0.788742            0.457190    33.155225        0.201059
+EfficientNetB0        0.790078            0.611626    17.845182        0.356012
+OzgunCNN              0.018041            0.018041     0.000000        0.018041
+OzgunCNN-KA           0.592109            0.516962     7.514705        0.400654

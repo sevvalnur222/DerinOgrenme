@@ -1,0 +1,32 @@
+{
+  "num_raw": 4752,
+  "num_kept": 4752,
+  "removed": 0,
+  "conflicting_hash_groups": 0,
+  "unreadable": [],
+  "raw_class_counts": {
+    "Cardboard": 461,
+    "Food Organics": 411,
+    "Glass": 420,
+    "Metal": 790,
+    "Miscellaneous Trash": 495,
+    "Paper": 500,
+    "Plastic": 921,
+    "Textile Trash": 318,
+    "Vegetation": 436
+  },
+  "kept_class_counts": {
+    "Cardboard": 461,
+    "Food Organics": 411,
+    "Glass": 420,
+    "Metal": 790,
+    "Miscellaneous Trash": 495,
+    "Paper": 500,
+    "Plastic": 921,
+    "Textile Trash": 318,
+    "Vegetation": 436
+  },
+  "size_counts": {
+    "524x524": 4752
+  }
+}

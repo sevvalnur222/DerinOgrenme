@@ -1,0 +1,3 @@
+model,params,trainable_params,epochs,best_epoch,feature_extraction_seconds,training_seconds,total_seconds
+OzgunCNN,204137,203497,5,1,0.0,22.70733824800004,25.838946701000168
+OzgunCNN-KA,204137,203497,12,9,0.0,52.03526402499983,55.98960388699993
